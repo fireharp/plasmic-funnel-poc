@@ -1,0 +1,24 @@
+.root:global(.__wab_instance) {
+  width: 300px;
+  box-sizing: border-box;
+  object-fit: cover;
+  background: var(--token-qIJdkAtjuwV2);
+  position: relative;
+  overflow: auto;
+  box-shadow:
+    0px 0px 12px 0px #00000040,
+    0px 0px 0px 0.5px var(--token-KTJKNMc2EtU9);
+  border-radius: var(--token--CXrAlW5X4R6);
+  padding: var(--token-hStK4O8Q1E6H);
+}
+.ariaListBox:global(.__wab_instance) {
+  box-sizing: border-box;
+  object-fit: cover;
+  max-width: 100%;
+  width: 100%;
+  outline-style: none;
+  min-width: 0;
+}
+.menuSection2__j0NJ:global(.__wab_instance):global(.__wab_instance) {
+  max-width: 100%;
+}
